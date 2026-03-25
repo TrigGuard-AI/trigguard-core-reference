@@ -10,6 +10,10 @@ to validate protocol conformance.
 
 It is not the production runtime but acts as a reference model.
 
+## Core terms
+
+Aligned with the protocol spec: **Execution Surface**, **Protocol Contract**, **Protocol Fingerprint**, **Audit Bundle**, **Verifier**, and **OER** (Operational Evidence Record).
+
 ## Authority Hierarchy
 
 trigguard-protocol → canonical specification  
